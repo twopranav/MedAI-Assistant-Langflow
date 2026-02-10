@@ -1,6 +1,4 @@
-Here is the complete, single Markdown file. You can copy this entire block and paste it directly into your `README.md` file on GitHub.
-
-```markdown
+```
 # MedAI - Chronic Disease Predicting Assistant 🩺
 
 ![MedAI Banner](https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80)
