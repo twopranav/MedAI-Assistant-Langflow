@@ -1,7 +1,5 @@
 # MedAI - Chronic Disease Predicting Assistant 🩺
 
-![MedAI Banner](https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80)
-
 **MedAI** is a personal health assistant powered by **Langflow** and **Streamlit**. It uses an advanced AI agent hosted on DataStax Astra DB to analyze user symptoms and health data, providing preliminary insights and predictions regarding chronic conditions.
 
 The application features a modern, medical-themed UI with a dynamic "Hero-to-Chat" interface that adapts as you interact with it, ensuring a professional and reassuring user experience.
