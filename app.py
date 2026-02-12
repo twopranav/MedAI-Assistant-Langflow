@@ -233,6 +233,6 @@ if prompt := st.chat_input("Describe your symptoms..."):
 # 4. Footer Panel
 st.markdown("""
 <div class="footer-panel">
-    <p class="footer-text">Chronic disease predicting assistant</p>
+    <p class="footer-text">Chronic Disease Predicting Assistant</p>
 </div>
 """, unsafe_allow_html=True)
